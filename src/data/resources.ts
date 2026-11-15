@@ -1095,7 +1095,7 @@ const _resources: Resources = [
   {
     date: '2026-11-15',
     description:
-      "oftware used to be made like a painting, one layer at a time. With agents, it's closer to sculpture, and the hard part is seeing what to keep.",
+      "Software used to be made like a painting, one layer at a time. With agents, it's closer to sculpture, and the hard part is seeing what to keep.",
     format: 'read',
     id: '',
     title: 'By taking away',
