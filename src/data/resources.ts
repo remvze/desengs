@@ -1092,6 +1092,15 @@ const _resources: Resources = [
     title: 'Microinteractions',
     url: 'https://microinteractions.dev',
   },
+  {
+    date: '2026-11-15',
+    description:
+      "oftware used to be made like a painting, one layer at a time. With agents, it's closer to sculpture, and the hard part is seeing what to keep.",
+    format: 'read',
+    id: '',
+    title: 'By taking away',
+    url: 'https://haydenbleasel.com/writing/taking-away',
+  },
 ];
 
 export const resources = reverseArray(_resources);
