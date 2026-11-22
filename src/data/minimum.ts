@@ -1441,6 +1441,34 @@ const _websites: Array<{
     screenshot: '2026-11-07-pdepablo-com.webp',
     url: 'https://pdepablo.com',
   },
+  {
+    address: 'faizanwar.com',
+    date: '2026-11-22',
+    name: 'Faiz Anwar',
+    screenshot: '2026-11-22-faizanwar-com.webp',
+    url: 'https://faizanwar.com',
+  },
+  {
+    address: 'union.design',
+    date: '2026-11-22',
+    name: 'Union',
+    screenshot: '2026-11-22-union-design.webp',
+    url: 'https://union.design',
+  },
+  {
+    address: 'samuelzhang.ca',
+    date: '2026-11-22',
+    name: 'samuel zhang',
+    screenshot: '2026-11-22-samuelzhang-ca.webp',
+    url: 'https://samuelzhang.ca',
+  },
+  {
+    address: 'minnix.cv',
+    date: '2026-11-22',
+    name: 'Minnix',
+    screenshot: '2026-11-22-minnix-cv.webp',
+    url: 'https://minnix.cv',
+  },
 ];
 
 export const websites = reverseArray(
