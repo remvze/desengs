@@ -1108,7 +1108,7 @@ const _resources: Resources = [
     format: 'read',
     id: '',
     title: 'The discipline of deletion',
-    url: 'https://haydenbleasel.com/writing/taking-away',
+    url: 'https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion',
   },
 ];
 
