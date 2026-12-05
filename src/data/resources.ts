@@ -1101,6 +1101,15 @@ const _resources: Resources = [
     title: 'By taking away',
     url: 'https://haydenbleasel.com/writing/taking-away',
   },
+  {
+    date: '2026-12-05',
+    description:
+      'A few weeks ago, I attended a design critique where a few experienced designers reviewed the work of five finalist teams in a student competition.',
+    format: 'read',
+    id: '',
+    title: 'The discipline of deletion',
+    url: 'https://haydenbleasel.com/writing/taking-away',
+  },
 ];
 
 export const resources = reverseArray(_resources);
