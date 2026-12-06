@@ -1110,6 +1110,14 @@ const _resources: Resources = [
     title: 'The discipline of deletion',
     url: 'https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion',
   },
+  {
+    date: '2026-12-06',
+    description: '',
+    format: 'browse',
+    id: '',
+    title: 'Design Manifestos',
+    url: 'https://designmanifestos.org/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
