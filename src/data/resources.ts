@@ -1118,6 +1118,15 @@ const _resources: Resources = [
     title: 'Design Manifestos',
     url: 'https://designmanifestos.org/',
   },
+  {
+    date: '2026-12-07',
+    description:
+      'A library of every single UI style guide and guideline document',
+    format: 'browse',
+    id: '',
+    title: 'UI style guides',
+    url: 'https://aresluna.org/ui-style-guides/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
