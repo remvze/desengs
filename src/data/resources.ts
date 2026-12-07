@@ -1118,6 +1118,15 @@ const _resources: Resources = [
     title: 'Design Manifestos',
     url: 'https://designmanifestos.org/',
   },
+  {
+    date: '2026-12-07',
+    description:
+      'Free, no-signup gallery of curated web and product interface screenshots organized by category and visual style.',
+    format: 'browse',
+    id: '',
+    title: 'Refto Explore',
+    url: 'https://refto.one/explore',
+  },
 ];
 
 export const resources = reverseArray(_resources);
