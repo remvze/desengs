@@ -1127,6 +1127,14 @@ const _resources: Resources = [
     title: 'UI style guides',
     url: 'https://aresluna.org/ui-style-guides/',
   },
+  {
+    date: '2026-12-10',
+    description: 'Things that work well, and things that kind of failed.',
+    format: 'read',
+    id: '',
+    title: 'How I use AI as a solo designer',
+    url: 'https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e',
+  },
 ];
 
 export const resources = reverseArray(_resources);
