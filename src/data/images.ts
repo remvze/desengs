@@ -695,6 +695,58 @@ const _images: Array<{
       url: 'https://ankar.ai',
     },
   },
+  {
+    date: '2026-12-13',
+    dimensions: {
+      height: 630,
+      width: 1200,
+    },
+    image: '2026-12-13-mimosaagency-com.webp',
+    source: {
+      address: 'mimosaagency.com',
+      name: 'mimosa',
+      url: 'https://mimosaagency.com',
+    },
+  },
+  {
+    date: '2026-12-13',
+    dimensions: {
+      height: 630,
+      width: 1200,
+    },
+    image: '2026-12-13-exemplarfromsweden-com.webp',
+    source: {
+      address: 'exemplarfromsweden.com',
+      name: 'Exemplar',
+      url: 'https://exemplarfromsweden.com',
+    },
+  },
+  {
+    date: '2026-12-13',
+    dimensions: {
+      height: 630,
+      width: 1200,
+    },
+    image: '2026-12-13-locomotive-ca.webp',
+    source: {
+      address: 'locomotive.ca',
+      name: 'Locomotive',
+      url: 'https://locomotive.ca/en',
+    },
+  },
+  {
+    date: '2026-12-13',
+    dimensions: {
+      height: 1256,
+      width: 2400,
+    },
+    image: '2026-12-13-increase-com.webp',
+    source: {
+      address: 'increase.com',
+      name: 'Increase',
+      url: 'https://increase.com',
+    },
+  },
 ];
 
 export const images = reverseArray(
