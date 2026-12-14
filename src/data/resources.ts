@@ -1137,8 +1137,7 @@ const _resources: Resources = [
   },
   {
     date: '2026-12-14',
-    description:
-      'An encyclopedia written by a deliberating panel of models: blind ledgers, cross-examination, lot-drawn juries, and a bias report.',
+    description: 'A collection of our favorite designers.',
     format: 'browse',
     id: '',
     title: 'Deimos',
