@@ -1135,6 +1135,15 @@ const _resources: Resources = [
     title: 'How I use AI as a solo designer',
     url: 'https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e',
   },
+  {
+    date: '2026-12-14',
+    description:
+      'An encyclopedia written by a deliberating panel of models: blind ledgers, cross-examination, lot-drawn juries, and a bias report.',
+    format: 'browse',
+    id: '',
+    title: 'Deimos',
+    url: 'https://deimos.evilrabbit.com/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
