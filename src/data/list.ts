@@ -447,6 +447,14 @@ const designEngineers: DesignEngineers = [
     name: 'Rob Hough',
     website: 'https://heymynameisrob.com/',
   },
+  {
+    definition:
+      'Design engineering is closing the gap between the picture and the working thing. I make the design calls inside the code, where they actually show up.',
+    github: 'https://github.com/Egaliy',
+    name: 'Egor Galiy',
+    website: 'https://egor.digital/',
+    x: 'https://x.com/galiy_egor',
+  },
 ];
 
 export const list = designEngineers
