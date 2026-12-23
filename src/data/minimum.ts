@@ -1469,6 +1469,34 @@ const _websites: Array<{
     screenshot: '2026-11-22-minnix-cv.webp',
     url: 'https://minnix.cv',
   },
+  {
+    address: 'dorianvdv.com',
+    date: '2026-12-23',
+    name: 'Dorian',
+    screenshot: '2026-12-23-dorianvdv-com.webp',
+    url: 'https://dorianvdv.com',
+  },
+  {
+    address: 'mahlke.design',
+    date: '2026-12-23',
+    name: 'Aaron Mahlke',
+    screenshot: '2026-12-23-mahlke-design.webp',
+    url: 'https://mahlke.design',
+  },
+  {
+    address: 'eduardwieandt.com',
+    date: '2026-12-23',
+    name: 'Eduard Wieandt',
+    screenshot: '2026-12-23-eduardwieandt-com.webp',
+    url: 'https://eduardwieandt.com',
+  },
+  {
+    address: 'ultrafast.company',
+    date: '2026-12-23',
+    name: 'ultrafast company',
+    screenshot: '2026-12-23-ultrafast-company.webp',
+    url: 'https://ultrafast.company',
+  },
 ];
 
 export const websites = reverseArray(
