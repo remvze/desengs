@@ -1143,6 +1143,22 @@ const _resources: Resources = [
     title: 'Deimos',
     url: 'https://deimos.evilrabbit.com/',
   },
+  {
+    date: '2026-12-26',
+    description: '',
+    format: 'read',
+    id: '',
+    title: 'Absorbing Friction For Others',
+    url: 'https://blog.jim-nielsen.com/2026/absorbing-friction/',
+  },
+  {
+    date: '2026-12-26',
+    description: 'Generative SVG patterns for designers.',
+    format: 'use',
+    id: '',
+    title: 'Book of Shapes',
+    url: 'https://bookofshapes.com/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
