@@ -1159,6 +1159,14 @@ const _resources: Resources = [
     title: 'Book of Shapes',
     url: 'https://bookofshapes.com/',
   },
+  {
+    date: '2026-12-27',
+    description: 'Animated SVG avatars, generated from any name.',
+    format: 'build',
+    id: '',
+    title: 'Winkfold',
+    url: 'https://winkfold.dev/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
