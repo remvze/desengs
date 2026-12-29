@@ -1167,6 +1167,14 @@ const _resources: Resources = [
     title: 'Winkfold',
     url: 'https://winkfold.dev/',
   },
+  {
+    date: '2026-12-29',
+    description: '26 interactive HTML5 science labs with copperplate cutaways.',
+    format: 'use',
+    id: '',
+    title: 'NENE.im',
+    url: 'https://nene.im/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
