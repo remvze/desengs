@@ -1167,6 +1167,15 @@ const _resources: Resources = [
     title: 'Winkfold',
     url: 'https://winkfold.dev/',
   },
+  {
+    date: '2026-12-30',
+    description:
+      'Icons, sounds and haptics that move together, ready to drop into your app.',
+    format: 'build',
+    id: '',
+    title: 'Flourishes',
+    url: 'https://flourishes.dev/',
+  },
 ];
 
 export const resources = reverseArray(_resources);
